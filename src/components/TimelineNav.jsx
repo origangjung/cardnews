@@ -7,10 +7,10 @@ export function TimelineNav({ items, currentPage, onSelect }) {
           key={item.month}
           type="button"
           aria-current={currentPage === item.page ? 'page' : undefined}
+          aria-label={item.label}
           onClick={() => onSelect(item.page)}
         >
-          <span>{item.month}</span>
-          {item.label}
+          {Number(item.month)}월
         </button>
       ))}
     </nav>

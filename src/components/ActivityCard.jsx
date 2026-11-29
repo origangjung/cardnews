@@ -1,7 +1,6 @@
-function ActivityPoint({ point, index }) {
+function ActivityPoint({ point }) {
   return (
     <li className="point">
-      <span className="point__number">{String(index + 1).padStart(2, '0')}</span>
       <div>
         <strong>{point.title}</strong>
         <p>{point.body}</p>
@@ -57,8 +56,8 @@ export function ActivityCard({ activity }) {
     >
       <div className="activity-card__header">
         <div>
-          <span className="activity-card__label">{activity.label}</span>
           <h2>{activity.newsTitle}</h2>
+          <span className="activity-card__label">{activity.label}</span>
         </div>
         <time>{activity.date}</time>
       </div>
@@ -79,11 +78,19 @@ export function ActivityCard({ activity }) {
 
       <p className="activity-card__summary">{activity.summary}</p>
 
-      <ul className="point-list">
-        {activity.points.map((point, index) => (
-          <ActivityPoint point={point} index={index} key={point.title} />
-        ))}
-      </ul>
+      <div className="activity-card__details">
+        <ul className="point-list">
+          {activity.points.map((point) => (
+            <ActivityPoint point={point} key={point.title} />
+          ))}
+        </ul>
+        {activity.programFlow && (
+          <section className="program-flow">
+            <h3>프로그램 진행 흐름</h3>
+            <p>{activity.programFlow}</p>
+          </section>
+        )}
+      </div>
 
       <blockquote>{activity.quote}</blockquote>
     </article>

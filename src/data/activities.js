@@ -4,6 +4,7 @@ import mayImage from "../assets/cardnews/may.webp";
 import groupImage from "../assets/cardnews/group.webp";
 import october1Image from "../assets/cardnews/october1.png";
 import october2Image from "../assets/cardnews/october2.png";
+import novemberImage from "../assets/cardnews/november1.webp";
 
 export const activities = [
   {
@@ -190,5 +191,40 @@ export const activities = [
     quote:
       "AI로 시작한 아이디어에 나의 경험과 검토를 더해, 캠퍼스의 이야기를 더 쉽고 생생하게 전합니다.",
     palette: "coral",
+  },
+  {
+    month: "11",
+    label: "11월 활동",
+    date: "2026.11.28–29",
+    title: "구름 AI 해커톤 참여",
+    newsTitle: "구름 AI 해커톤, 1박 2일 동안 팀으로 AI 서비스를 만들다",
+    programName: "구름 AI 해커톤",
+    kicker: "AI로 만드는 새로운 변화",
+    photo: {
+      src: novemberImage,
+      alt: "노트북으로 작업하는 참가자들과 앞쪽 발표 화면이 보이는 해커톤 현장",
+      caption: "구름 AI 해커톤 개발 현장",
+    },
+    summary:
+      "2026년 11월 28일부터 29일까지 1박 2일간 구름 AI 해커톤에 참여했습니다. 행정, 교육, 의료·헬스케어, 산업, 문화·콘텐츠 등 다양한 분야의 문제를 해결할 AI 서비스를 기획하고 개발하는 행사였습니다.",
+    points: [
+      {
+        title: "특강과 개발 환경 준비",
+        body: "첫날에는 해커톤 특화 특강에서 AI 활용과 개발을 배웠습니다. 행사 진행 방식과 평가 기준을 안내받은 뒤, 해커톤 전용 API 키를 발급받고 개발 환경을 구성했습니다.",
+      },
+      {
+        title: "밤을 이어간 팀 개발",
+        body: "오후 8시부터 다음 날 오전 8시까지 팀별로 기획, 개발, 발표 준비를 진행했습니다. 아이디어를 공유해 주제를 정하고 역할을 나눠 서비스를 개발했습니다. 개발 중 궁금한 점은 멘토링을 통해 도움을 받을 수 있었습니다.",
+      },
+      {
+        title: "팀 발표와 심사",
+        body: "둘째 날에는 결과물을 바탕으로 팀별 7분 내외의 발표와 질의응답을 진행했습니다. 문제정의, 혁신성, 협업성, 완성도, AI 활용 적절성, 발표를 기준으로 심사가 진행됐으며, 시상과 총평, 만족도 조사로 일정이 마무리됐습니다.",
+      },
+    ],
+    programFlow:
+      "해커톤 특화 특강 → 행사 및 평가 기준 안내 → AI API 키 발급 및 개발 환경 구성 → 팀별 아이디어 기획 및 역할 분담 → 서비스 개발 및 멘토링 → 발표 준비 → 팀별 발표 및 질의응답 → 심사 및 시상 → 총평 및 만족도 조사",
+    quote:
+      "학교에서 배운 전공 지식과 AI 기술을 실제 프로젝트에 적용했습니다. 제한된 시간 안에 팀원들과 아이디어를 구체화하며 협업과 시간 관리의 중요성을 느꼈고, AI를 여러 분야의 문제 해결에 활용할 수 있다는 점을 배웠습니다.",
+    palette: "green",
   },
 ];

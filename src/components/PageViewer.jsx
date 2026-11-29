@@ -31,6 +31,8 @@ export function PageViewer({ pages, currentPage, direction }) {
           direction === 'next' ? 'flip-next' : 'flip-prev'
         }`}
         key={page.id}
+        tabIndex={page.fullscreen ? undefined : 0}
+        aria-label={page.fullscreen ? undefined : '활동 기사'}
       >
         {page.content}
       </section>

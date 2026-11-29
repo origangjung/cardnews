@@ -13,7 +13,7 @@ export function PageControls({ currentPage, totalPages, onPrev, onNext }) {
         이전
       </button>
       <div className="page-status">
-        <span className="page-count">
+        <span className="page-count" role="status" aria-label={`전체 ${totalPages}쪽 중 ${currentPage + 1}쪽`}>
           <strong>{String(currentPage + 1).padStart(2, '0')}</strong>
           <span className="page-count__divider">/</span>
           {String(totalPages).padStart(2, '0')}
