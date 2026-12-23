@@ -1,16 +1,14 @@
-export function TimelineNav({ items, currentPage, onSelect }) {
+export function TimelineNav({ pages, currentPage, onSelect }) {
   return (
     <nav className="timeline" aria-label="활동 월별 목차">
-      {items.map((item) => (
+      {pages.map(({ id, label, activity }, index) => (
         <button
-          className={currentPage === item.page ? 'is-active' : ''}
-          key={item.month}
-          type="button"
-          aria-current={currentPage === item.page ? 'page' : undefined}
-          aria-label={item.label}
-          onClick={() => onSelect(item.page)}
+          key={id}
+          aria-current={currentPage === index ? 'page' : undefined}
+          aria-label={activity?.label ?? label}
+          onClick={() => onSelect(index)}
         >
-          {Number(item.month)}월
+          {label}
         </button>
       ))}
     </nav>

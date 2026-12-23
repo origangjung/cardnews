@@ -5,6 +5,7 @@ import groupImage from "../assets/cardnews/group.webp";
 import october1Image from "../assets/cardnews/october1.png";
 import october2Image from "../assets/cardnews/october2.png";
 import novemberImage from "../assets/cardnews/november1.webp";
+import decemberImage from "../assets/cardnews/december.webp";
 
 export const activities = [
   {
@@ -226,5 +227,40 @@ export const activities = [
     quote:
       "학교에서 배운 전공 지식과 AI 기술을 실제 프로젝트에 적용했습니다. 제한된 시간 안에 팀원들과 아이디어를 구체화하며 협업과 시간 관리의 중요성을 느꼈고, AI를 여러 분야의 문제 해결에 활용할 수 있다는 점을 배웠습니다.",
     palette: "green",
+  },
+  {
+    month: "12",
+    label: "12월 활동",
+    date: "2026.12.23",
+    title: "전공동아리 경진대회 참가",
+    newsTitle: "재학생과 졸업생을 잇는 Grad-Link 2.0을 선보이다",
+    programName: "전공동아리 경진대회",
+    kicker: "전공동아리가 직접 만든 작품을 전시하고 시연하는 자리",
+    photo: {
+      src: decemberImage,
+      type: "poster",
+      alt: "스마트소프트웨어학과 Sapphire 부스에 걸린 Grad-Link 포스터와 진로 질문을 띄운 시연 화면",
+      caption: "Sapphire 팀의 Grad-Link 2.0 전시 부스",
+    },
+    summary:
+      "12월 23일, 스마트소프트웨어학과 Sapphire 팀으로 전공동아리 경진대회에 참가했습니다. 저희 팀은 재학생이 현업에서 일하는 졸업생에게 진로와 취업에 관한 조언을 구할 수 있는 멘토링 플랫폼 ‘Grad-Link 2.0’을 출품했습니다.",
+    points: [
+      {
+        title: "나에게 맞는 선배 찾기",
+        body: "재학생은 맞춤 추천을 받거나 관심 직무와 상담 주제로 졸업생 멘토를 직접 찾을 수 있습니다. 멘토가 상담 신청을 수락하면 일대일 채팅으로 실시간 대화를 나눌 수 있습니다.",
+      },
+      {
+        title: "공개 진로 질문과 답변",
+        body: "저는 프론트엔드 개발을 맡아 전시 부스에서 서비스 사용법을 소개했습니다. 시연 화면에 나온 “실패한 경험도 말해도 될까요?”처럼 질문을 공개하면 다른 학생들도 선배의 답변을 읽을 수 있습니다.",
+      },
+      {
+        title: "다른 학과의 작품 체험",
+        body: "다른 학과의 전공동아리도 직접 기획하고 만든 작품을 선보였습니다. 각 부스에서는 개발 과정을 듣고 주요 기능을 직접 체험할 수 있었습니다.",
+      },
+    ],
+    programFlow: "오전 9시부터 오후 4시까지 · 작품 전시 및 시연 → 작품 평가 → 시상식",
+    quote:
+      "수업에서 배운 내용을 팀원들과 함께 실제 서비스로 만들어 보면서 전공동아리 활동의 가치를 느꼈습니다. 직접 프로젝트를 기획하고 개발해 보고 싶은 학우들에게 동아리 활동과 경진대회 참여를 추천합니다.",
+    palette: "blue",
   },
 ];

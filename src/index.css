@@ -1,35 +1,35 @@
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+
 :root {
-  font-family:
-    Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic',
-    system-ui, sans-serif;
-  color: #151d29;
-  background: #edf2f6;
+  font-family: 'Pretendard Variable', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --ink: #142743;
+  --muted: #51627a;
+  --accent: #175be3;
+  --line: #dce5f1;
+  color: var(--ink);
+  background: #f5f8fd;
   font-synthesis: none;
-  text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  scrollbar-color: #b7c7dd transparent;
 }
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  min-width: 280px;
-}
-
-button,
-input,
-textarea,
-select {
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, figure, blockquote { margin: 0; }
+button {
   font: inherit;
+  border: none;
+  color: inherit;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  transition: color .16s, background-color .16s, box-shadow .16s, transform .16s;
 }
-
-#root {
-  min-height: 100svh;
+button:disabled { cursor: default; }
+button:not(:disabled):active { transform: scale(.97); }
+:focus-visible { outline: 3px solid #205fea; outline-offset: 3px; }
+::selection { color: #102748; background: #cbe4ff; }
+img, svg { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
